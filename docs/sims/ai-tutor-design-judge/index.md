@@ -1,8 +1,8 @@
 ---
 title: "AI Tutor Design Judge"
 description: "Judge six fictional AI tutor designs as likely to harm learning, mixed, or likely to help, by applying the five-guardrail rule."
-image: /sims/ai-tutor-design-judge/ai-tutor-design-judge.png
-og:image: /sims/ai-tutor-design-judge/ai-tutor-design-judge.png
+image: sims/ai-tutor-design-judge/ai-tutor-design-judge.png
+og:image: sims/ai-tutor-design-judge/ai-tutor-design-judge.png
 twitter:image: /sims/ai-tutor-design-judge/ai-tutor-design-judge.png
 social:
    cards: false

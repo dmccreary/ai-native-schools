@@ -1,8 +1,8 @@
 ---
 title: "Schooling and EdTech Timeline"
 description: "Explore twenty events in the history of schooling and educational technology from 1848 to 2022, then place eight of them in their eras."
-image: /sims/schooling-edtech-timeline/schooling-edtech-timeline.png
-og:image: /sims/schooling-edtech-timeline/schooling-edtech-timeline.png
+image: sims/schooling-edtech-timeline/schooling-edtech-timeline.png
+og:image: sims/schooling-edtech-timeline/schooling-edtech-timeline.png
 twitter:image: /sims/schooling-edtech-timeline/schooling-edtech-timeline.png
 social:
    cards: false

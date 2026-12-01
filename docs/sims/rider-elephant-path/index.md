@@ -1,8 +1,8 @@
 ---
 title: "Rider, Elephant, or Path?"
 description: "Classify nine change tactics as directing the rider, motivating the elephant, or shaping the path, the three parts of the Switch framework."
-image: /sims/rider-elephant-path/rider-elephant-path.png
-og:image: /sims/rider-elephant-path/rider-elephant-path.png
+image: sims/rider-elephant-path/rider-elephant-path.png
+og:image: sims/rider-elephant-path/rider-elephant-path.png
 twitter:image: /sims/rider-elephant-path/rider-elephant-path.png
 social:
    cards: false

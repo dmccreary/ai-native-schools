@@ -1,8 +1,8 @@
 ---
 title: "Tutor Reply Hint Levels"
 description: "Classify eight AI tutor replies to the same juice-price question by hint level, from 1 (asks a question) to 4 (gives the answer)."
-image: /sims/tutor-reply-hint-levels/tutor-reply-hint-levels.png
-og:image: /sims/tutor-reply-hint-levels/tutor-reply-hint-levels.png
+image: sims/tutor-reply-hint-levels/tutor-reply-hint-levels.png
+og:image: sims/tutor-reply-hint-levels/tutor-reply-hint-levels.png
 twitter:image: /sims/tutor-reply-hint-levels/tutor-reply-hint-levels.png
 social:
    cards: false

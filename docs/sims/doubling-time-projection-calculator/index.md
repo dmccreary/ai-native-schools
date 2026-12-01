@@ -1,8 +1,8 @@
 ---
 title: "Doubling Time Projection Calculator"
 description: "Calculate how many months a 50-minute task horizon takes to reach 40 hours for doubling times of 4, 5, and 6 months, then explore other doubling times and targets."
-image: /sims/doubling-time-projection-calculator/doubling-time-projection-calculator.png
-og:image: /sims/doubling-time-projection-calculator/doubling-time-projection-calculator.png
+image: sims/doubling-time-projection-calculator/doubling-time-projection-calculator.png
+og:image: sims/doubling-time-projection-calculator/doubling-time-projection-calculator.png
 twitter:image: /sims/doubling-time-projection-calculator/doubling-time-projection-calculator.png
 social:
    cards: false

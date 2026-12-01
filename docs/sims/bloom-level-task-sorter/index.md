@@ -1,8 +1,8 @@
 ---
 title: "Bloom Level Task Sorter"
 description: "Sort twelve classroom tasks into the six levels of the revised Bloom's Taxonomy, with a hint and a second try for each task."
-image: /sims/bloom-level-task-sorter/bloom-level-task-sorter.png
-og:image: /sims/bloom-level-task-sorter/bloom-level-task-sorter.png
+image: sims/bloom-level-task-sorter/bloom-level-task-sorter.png
+og:image: sims/bloom-level-task-sorter/bloom-level-task-sorter.png
 twitter:image: /sims/bloom-level-task-sorter/bloom-level-task-sorter.png
 social:
    cards: false

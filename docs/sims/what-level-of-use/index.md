@@ -1,8 +1,8 @@
 ---
 title: "What Level of Use Is This?"
 description: "Classify eight teacher behaviors by CBAM level of use, from nonuse to renewal."
-image: /sims/what-level-of-use/what-level-of-use.png
-og:image: /sims/what-level-of-use/what-level-of-use.png
+image: sims/what-level-of-use/what-level-of-use.png
+og:image: sims/what-level-of-use/what-level-of-use.png
 twitter:image: /sims/what-level-of-use/what-level-of-use.png
 social:
    cards: false

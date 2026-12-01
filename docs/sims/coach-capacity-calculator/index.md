@@ -1,8 +1,8 @@
 ---
 title: "Coach Capacity Calculator"
 description: "Calculate the number of coaches a rollout needs, rounding up, and the number of teachers a given number of coaches can support."
-image: /sims/coach-capacity-calculator/coach-capacity-calculator.png
-og:image: /sims/coach-capacity-calculator/coach-capacity-calculator.png
+image: sims/coach-capacity-calculator/coach-capacity-calculator.png
+og:image: sims/coach-capacity-calculator/coach-capacity-calculator.png
 twitter:image: /sims/coach-capacity-calculator/coach-capacity-calculator.png
 social:
    cards: false

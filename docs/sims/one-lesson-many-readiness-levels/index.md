@@ -1,8 +1,8 @@
 ---
 title: "One Lesson, Many Readiness Levels"
 description: "Predict where one whole-class lesson should be pitched for a class spread across eight readiness levels, then move the pitch to see who is in reach."
-image: /sims/one-lesson-many-readiness-levels/one-lesson-many-readiness-levels.png
-og:image: /sims/one-lesson-many-readiness-levels/one-lesson-many-readiness-levels.png
+image: sims/one-lesson-many-readiness-levels/one-lesson-many-readiness-levels.png
+og:image: sims/one-lesson-many-readiness-levels/one-lesson-many-readiness-levels.png
 twitter:image: /sims/one-lesson-many-readiness-levels/one-lesson-many-readiness-levels.png
 social:
    cards: false

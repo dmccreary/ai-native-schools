@@ -1,8 +1,8 @@
 ---
 title: "Morning Time Budget"
 description: "Calculate the minutes, hours, and school days a compressed academic morning frees, and the speedup it requires, then explore the trade-off with sliders."
-image: /sims/morning-time-budget/morning-time-budget.png
-og:image: /sims/morning-time-budget/morning-time-budget.png
+image: sims/morning-time-budget/morning-time-budget.png
+og:image: sims/morning-time-budget/morning-time-budget.png
 twitter:image: /sims/morning-time-budget/morning-time-budget.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Where Is It on the Hype Cycle?"
 description: "Place eight events from the history of educational technology on the five stages of the hype cycle."
-image: /sims/where-on-hype-cycle/where-on-hype-cycle.png
-og:image: /sims/where-on-hype-cycle/where-on-hype-cycle.png
+image: sims/where-on-hype-cycle/where-on-hype-cycle.png
+og:image: sims/where-on-hype-cycle/where-on-hype-cycle.png
 twitter:image: /sims/where-on-hype-cycle/where-on-hype-cycle.png
 social:
    cards: false

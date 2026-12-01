@@ -1,8 +1,8 @@
 ---
 title: "Spacing and Retrieval Retention Explorer"
 description: "Predict which review schedule and method keep the most memory for a day-30 exam, then compare forgetting curves for massed, spaced, and expanding reviews."
-image: /sims/spacing-retrieval-retention-explorer/spacing-retrieval-retention-explorer.png
-og:image: /sims/spacing-retrieval-retention-explorer/spacing-retrieval-retention-explorer.png
+image: sims/spacing-retrieval-retention-explorer/spacing-retrieval-retention-explorer.png
+og:image: sims/spacing-retrieval-retention-explorer/spacing-retrieval-retention-explorer.png
 twitter:image: /sims/spacing-retrieval-retention-explorer/spacing-retrieval-retention-explorer.png
 social:
    cards: false

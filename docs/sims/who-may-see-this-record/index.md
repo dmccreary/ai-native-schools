@@ -1,8 +1,8 @@
 ---
 title: "Who May See This Record?"
 description: "Judge whether each of eight requests to see or use a student's learning record should be allowed, allowed only with an agreement and family notice, or refused."
-image: /sims/who-may-see-this-record/who-may-see-this-record.png
-og:image: /sims/who-may-see-this-record/who-may-see-this-record.png
+image: sims/who-may-see-this-record/who-may-see-this-record.png
+og:image: sims/who-may-see-this-record/who-may-see-this-record.png
 twitter:image: /sims/who-may-see-this-record/who-may-see-this-record.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Reinforcing or Balancing?"
 description: "Classify six causal loops from school change as reinforcing or balancing by counting the minus signs around each loop."
-image: /sims/reinforcing-or-balancing/reinforcing-or-balancing.png
-og:image: /sims/reinforcing-or-balancing/reinforcing-or-balancing.png
+image: sims/reinforcing-or-balancing/reinforcing-or-balancing.png
+og:image: sims/reinforcing-or-balancing/reinforcing-or-balancing.png
 twitter:image: /sims/reinforcing-or-balancing/reinforcing-or-balancing.png
 social:
    cards: false

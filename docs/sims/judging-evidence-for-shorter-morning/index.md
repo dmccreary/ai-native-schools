@@ -1,8 +1,8 @@
 ---
 title: "Judging the Evidence for a Shorter Morning"
 description: "Judge the strength of the evidence behind eight claims about AI tutoring and the compressed morning, using the five evidence levels from Chapter 2."
-image: /sims/judging-evidence-for-shorter-morning/judging-evidence-for-shorter-morning.png
-og:image: /sims/judging-evidence-for-shorter-morning/judging-evidence-for-shorter-morning.png
+image: sims/judging-evidence-for-shorter-morning/judging-evidence-for-shorter-morning.png
+og:image: sims/judging-evidence-for-shorter-morning/judging-evidence-for-shorter-morning.png
 twitter:image: /sims/judging-evidence-for-shorter-morning/judging-evidence-for-shorter-morning.png
 social:
    cards: false

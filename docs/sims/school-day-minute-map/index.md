@@ -1,8 +1,8 @@
 ---
 title: "Where the Minutes Go in a Traditional School Day"
 description: "Estimate how many minutes of an illustrative 425-minute middle-school day are whole-class direct instruction, then reveal a chart of where the minutes go."
-image: /sims/school-day-minute-map/school-day-minute-map.png
-og:image: /sims/school-day-minute-map/school-day-minute-map.png
+image: sims/school-day-minute-map/school-day-minute-map.png
+og:image: sims/school-day-minute-map/school-day-minute-map.png
 twitter:image: /sims/school-day-minute-map/school-day-minute-map.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Empathy or Not?"
 description: "Classify eight replies to a teacher who fears losing their job as dismissive, defensive, reassurance without substance, or empathic and substantive."
-image: /sims/empathy-or-not/empathy-or-not.png
-og:image: /sims/empathy-or-not/empathy-or-not.png
+image: sims/empathy-or-not/empathy-or-not.png
+og:image: sims/empathy-or-not/empathy-or-not.png
 twitter:image: /sims/empathy-or-not/empathy-or-not.png
 social:
    cards: false

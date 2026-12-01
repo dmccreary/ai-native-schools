@@ -1,8 +1,8 @@
 ---
 title: "List of MicroSims for AI-Native Schools"
 description: "A list of all the MicroSims used in the AI-Native Schools course"
-image: /sims/graph-viewer/graph-viewer.png
-og:image: /sims/graph-viewer/graph-viewer.png
+image: sims/graph-viewer/graph-viewer.png
+og:image: sims/graph-viewer/graph-viewer.png
 hide:
     toc
 ---

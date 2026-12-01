@@ -1,8 +1,8 @@
 ---
 title: "Missing Project Element"
 description: "Find the one essential project element that each of six fictional project descriptions lacks."
-image: /sims/missing-project-element/missing-project-element.png
-og:image: /sims/missing-project-element/missing-project-element.png
+image: sims/missing-project-element/missing-project-element.png
+og:image: sims/missing-project-element/missing-project-element.png
 twitter:image: /sims/missing-project-element/missing-project-element.png
 social:
    cards: false

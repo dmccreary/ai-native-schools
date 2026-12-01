@@ -1,8 +1,8 @@
 ---
 title: "Afternoon Program Quality Judge"
 description: "Judge six fictional afternoon programs as structured, partly structured, or unstructured by counting the SAFE practices each one includes."
-image: /sims/afternoon-program-quality-judge/afternoon-program-quality-judge.png
-og:image: /sims/afternoon-program-quality-judge/afternoon-program-quality-judge.png
+image: sims/afternoon-program-quality-judge/afternoon-program-quality-judge.png
+og:image: sims/afternoon-program-quality-judge/afternoon-program-quality-judge.png
 twitter:image: /sims/afternoon-program-quality-judge/afternoon-program-quality-judge.png
 social:
    cards: false

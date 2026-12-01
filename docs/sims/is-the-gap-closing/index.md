@@ -1,8 +1,8 @@
 ---
 title: "Is the Gap Closing?"
 description: "Compute the gap between higher-income and lower-income students before and after for five schools, and decide whether each gap is closing, widening, or unchanged."
-image: /sims/is-the-gap-closing/is-the-gap-closing.png
-og:image: /sims/is-the-gap-closing/is-the-gap-closing.png
+image: sims/is-the-gap-closing/is-the-gap-closing.png
+og:image: sims/is-the-gap-closing/is-the-gap-closing.png
 twitter:image: /sims/is-the-gap-closing/is-the-gap-closing.png
 social:
    cards: false

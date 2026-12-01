@@ -1,8 +1,8 @@
 ---
 title: "Cost per Student by Level"
 description: "Calculate the yearly cost per student and the district cost for Level 2, 3, and 4 textbooks from itemized costs, then explore AI usage, token price, and devices."
-image: /sims/cost-per-student-by-level/cost-per-student-by-level.png
-og:image: /sims/cost-per-student-by-level/cost-per-student-by-level.png
+image: sims/cost-per-student-by-level/cost-per-student-by-level.png
+og:image: sims/cost-per-student-by-level/cost-per-student-by-level.png
 twitter:image: /sims/cost-per-student-by-level/cost-per-student-by-level.png
 social:
    cards: false

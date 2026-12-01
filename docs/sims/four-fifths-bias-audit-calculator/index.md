@@ -1,8 +1,8 @@
 ---
 title: "Four-Fifths Bias Audit Calculator"
 description: "Calculate selection rates and four-fifths ratios for three student groups, decide which groups an audit flags, then change the counts and watch the flags update."
-image: /sims/four-fifths-bias-audit-calculator/four-fifths-bias-audit-calculator.png
-og:image: /sims/four-fifths-bias-audit-calculator/four-fifths-bias-audit-calculator.png
+image: sims/four-fifths-bias-audit-calculator/four-fifths-bias-audit-calculator.png
+og:image: sims/four-fifths-bias-audit-calculator/four-fifths-bias-audit-calculator.png
 twitter:image: /sims/four-fifths-bias-audit-calculator/four-fifths-bias-audit-calculator.png
 social:
    cards: false

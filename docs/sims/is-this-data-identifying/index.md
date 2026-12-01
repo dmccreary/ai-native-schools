@@ -1,8 +1,8 @@
 ---
 title: "Is This Data Identifying?"
 description: "Classify eight data fields as a direct identifier, identifying in combination, or not identifying."
-image: /sims/is-this-data-identifying/is-this-data-identifying.png
-og:image: /sims/is-this-data-identifying/is-this-data-identifying.png
+image: sims/is-this-data-identifying/is-this-data-identifying.png
+og:image: sims/is-this-data-identifying/is-this-data-identifying.png
 twitter:image: /sims/is-this-data-identifying/is-this-data-identifying.png
 social:
    cards: false

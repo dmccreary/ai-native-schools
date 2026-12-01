@@ -1,8 +1,8 @@
 ---
 title: "Verify the AI Summary"
 description: "Judge whether each of six statements in an AI-written summary is supported by a short source passage."
-image: /sims/verify-the-ai-summary/verify-the-ai-summary.png
-og:image: /sims/verify-the-ai-summary/verify-the-ai-summary.png
+image: sims/verify-the-ai-summary/verify-the-ai-summary.png
+og:image: sims/verify-the-ai-summary/verify-the-ai-summary.png
 twitter:image: /sims/verify-the-ai-summary/verify-the-ai-summary.png
 social:
    cards: false

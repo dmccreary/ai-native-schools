@@ -1,8 +1,8 @@
 ---
 title: "Which Kotter Step Is This?"
 description: "Classify eight leadership actions from one school's change effort by the Kotter step each carries out."
-image: /sims/which-kotter-step/which-kotter-step.png
-og:image: /sims/which-kotter-step/which-kotter-step.png
+image: sims/which-kotter-step/which-kotter-step.png
+og:image: sims/which-kotter-step/which-kotter-step.png
 twitter:image: /sims/which-kotter-step/which-kotter-step.png
 social:
    cards: false

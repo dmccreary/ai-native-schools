@@ -1,8 +1,8 @@
 ---
 title: "Force Field Balance"
 description: "Calculate the driving, restraining, and net forces for a school change, before and after reducing two restraining forces, then explore with sliders."
-image: /sims/force-field-balance/force-field-balance.png
-og:image: /sims/force-field-balance/force-field-balance.png
+image: sims/force-field-balance/force-field-balance.png
+og:image: sims/force-field-balance/force-field-balance.png
 twitter:image: /sims/force-field-balance/force-field-balance.png
 social:
    cards: false

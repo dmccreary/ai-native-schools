@@ -1,8 +1,8 @@
 ---
 title: "Challenge and Prior Knowledge Zone Explorer"
 description: "Predict whether a student is bored, engaged, in productive struggle, or overwhelmed from the gap between task challenge and prior knowledge, then explore the model."
-image: /sims/challenge-knowledge-zone-explorer/challenge-knowledge-zone-explorer.png
-og:image: /sims/challenge-knowledge-zone-explorer/challenge-knowledge-zone-explorer.png
+image: sims/challenge-knowledge-zone-explorer/challenge-knowledge-zone-explorer.png
+og:image: sims/challenge-knowledge-zone-explorer/challenge-knowledge-zone-explorer.png
 twitter:image: /sims/challenge-knowledge-zone-explorer/challenge-knowledge-zone-explorer.png
 social:
    cards: false

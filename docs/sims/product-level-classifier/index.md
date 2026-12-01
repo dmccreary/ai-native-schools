@@ -1,8 +1,8 @@
 ---
 title: "Product Level Classifier"
 description: "Judge the real level of eight fictional learning products and label each vendor claim an overclaim, accurate, or an underclaim."
-image: /sims/product-level-classifier/product-level-classifier.png
-og:image: /sims/product-level-classifier/product-level-classifier.png
+image: sims/product-level-classifier/product-level-classifier.png
+og:image: sims/product-level-classifier/product-level-classifier.png
 twitter:image: /sims/product-level-classifier/product-level-classifier.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Prerequisite Chain Diagnosis"
 description: "Trace a student's failure on a fractions-to-proportions prerequisite map back to the root gap in five illustrative cases."
-image: /sims/prerequisite-chain-diagnosis/prerequisite-chain-diagnosis.png
-og:image: /sims/prerequisite-chain-diagnosis/prerequisite-chain-diagnosis.png
+image: sims/prerequisite-chain-diagnosis/prerequisite-chain-diagnosis.png
+og:image: sims/prerequisite-chain-diagnosis/prerequisite-chain-diagnosis.png
 twitter:image: /sims/prerequisite-chain-diagnosis/prerequisite-chain-diagnosis.png
 social:
    cards: false

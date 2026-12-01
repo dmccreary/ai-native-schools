@@ -1,8 +1,8 @@
 ---
 title: "Evidence Tier Claim Checker"
 description: "Judge the evidence behind ten fictional vendor claims by placing each in one of five evidence levels, from Strong to No evidence of effect."
-image: /sims/evidence-tier-claim-checker/evidence-tier-claim-checker.png
-og:image: /sims/evidence-tier-claim-checker/evidence-tier-claim-checker.png
+image: sims/evidence-tier-claim-checker/evidence-tier-claim-checker.png
+og:image: sims/evidence-tier-claim-checker/evidence-tier-claim-checker.png
 twitter:image: /sims/evidence-tier-claim-checker/evidence-tier-claim-checker.png
 social:
    cards: false

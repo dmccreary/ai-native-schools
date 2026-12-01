@@ -1,8 +1,8 @@
 ---
 title: "Source Credibility Checker"
 description: "Rate eight fictional sources of evidence about an education product as Lead only, Use with caution, or Reasonable weight by applying a three-part rule."
-image: /sims/source-credibility-checker/source-credibility-checker.png
-og:image: /sims/source-credibility-checker/source-credibility-checker.png
+image: sims/source-credibility-checker/source-credibility-checker.png
+og:image: sims/source-credibility-checker/source-credibility-checker.png
 twitter:image: /sims/source-credibility-checker/source-credibility-checker.png
 social:
    cards: false

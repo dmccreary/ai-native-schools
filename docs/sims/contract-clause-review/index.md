@@ -1,8 +1,8 @@
 ---
 title: "Contract Clause Review"
 description: "Judge eight clauses from a fictional AI product contract as acceptable, needing change, or a red flag."
-image: /sims/contract-clause-review/contract-clause-review.png
-og:image: /sims/contract-clause-review/contract-clause-review.png
+image: sims/contract-clause-review/contract-clause-review.png
+og:image: sims/contract-clause-review/contract-clause-review.png
 twitter:image: /sims/contract-clause-review/contract-clause-review.png
 social:
    cards: false

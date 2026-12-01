@@ -1,8 +1,8 @@
 ---
 title: "Building Blocks Concept Map"
 description: "Explore how the 21 Chapter 1 concepts depend on one another, then select the direct prerequisites of six concepts on the map."
-image: /sims/building-blocks-concept-map/building-blocks-concept-map.png
-og:image: /sims/building-blocks-concept-map/building-blocks-concept-map.png
+image: sims/building-blocks-concept-map/building-blocks-concept-map.png
+og:image: sims/building-blocks-concept-map/building-blocks-concept-map.png
 twitter:image: /sims/building-blocks-concept-map/building-blocks-concept-map.png
 social:
    cards: false

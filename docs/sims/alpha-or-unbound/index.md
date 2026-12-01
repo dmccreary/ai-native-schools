@@ -1,8 +1,8 @@
 ---
 title: "Alpha or Unbound?"
 description: "Compare Alpha School and Unbound Academy by placing nine facts as true of Alpha only, Unbound only, or both."
-image: /sims/alpha-or-unbound/alpha-or-unbound.png
-og:image: /sims/alpha-or-unbound/alpha-or-unbound.png
+image: sims/alpha-or-unbound/alpha-or-unbound.png
+og:image: sims/alpha-or-unbound/alpha-or-unbound.png
 twitter:image: /sims/alpha-or-unbound/alpha-or-unbound.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Ready Concepts Finder"
 description: "Select exactly the ready concepts in a 16-concept learning graph for six different sets of mastered concepts."
-image: /sims/ready-concepts-finder/ready-concepts-finder.png
-og:image: /sims/ready-concepts-finder/ready-concepts-finder.png
+image: sims/ready-concepts-finder/ready-concepts-finder.png
+og:image: sims/ready-concepts-finder/ready-concepts-finder.png
 twitter:image: /sims/ready-concepts-finder/ready-concepts-finder.png
 social:
    cards: false

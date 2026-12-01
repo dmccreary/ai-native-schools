@@ -1,8 +1,8 @@
 ---
 title: "Generate Once Versus Generate for Each Student"
 description: "Compare the yearly cost of generating a textbook once and serving it to everyone with generating content live for each student, and find the break-even number of students."
-image: /sims/generate-once-vs-live-cost/generate-once-vs-live-cost.png
-og:image: /sims/generate-once-vs-live-cost/generate-once-vs-live-cost.png
+image: sims/generate-once-vs-live-cost/generate-once-vs-live-cost.png
+og:image: sims/generate-once-vs-live-cost/generate-once-vs-live-cost.png
 twitter:image: /sims/generate-once-vs-live-cost/generate-once-vs-live-cost.png
 social:
    cards: false

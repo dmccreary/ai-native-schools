@@ -1,8 +1,8 @@
 ---
 title: "Is This a Normal Dip?"
 description: "Judge whether each of three pilot performance series shows a normal implementation dip, a deep or late dip, or no dip, using a stated rule."
-image: /sims/is-this-a-normal-dip/is-this-a-normal-dip.png
-og:image: /sims/is-this-a-normal-dip/is-this-a-normal-dip.png
+image: sims/is-this-a-normal-dip/is-this-a-normal-dip.png
+og:image: sims/is-this-a-normal-dip/is-this-a-normal-dip.png
 twitter:image: /sims/is-this-a-normal-dip/is-this-a-normal-dip.png
 social:
    cards: false

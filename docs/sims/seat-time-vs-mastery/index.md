@@ -1,8 +1,8 @@
 ---
 title: "Seat Time vs. Mastery"
 description: "Calculate how many of twenty students master a fixed-length course and how many hours the early finishers sit idle, then compare with a mastery-based schedule."
-image: /sims/seat-time-vs-mastery/seat-time-vs-mastery.png
-og:image: /sims/seat-time-vs-mastery/seat-time-vs-mastery.png
+image: sims/seat-time-vs-mastery/seat-time-vs-mastery.png
+og:image: sims/seat-time-vs-mastery/seat-time-vs-mastery.png
 twitter:image: /sims/seat-time-vs-mastery/seat-time-vs-mastery.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Match Activity to Skill"
 description: "Classify ten afternoon activities by the human skill each one builds most directly: collaboration, communication, empathy, creativity, or computational thinking."
-image: /sims/match-activity-to-skill/match-activity-to-skill.png
-og:image: /sims/match-activity-to-skill/match-activity-to-skill.png
+image: sims/match-activity-to-skill/match-activity-to-skill.png
+og:image: sims/match-activity-to-skill/match-activity-to-skill.png
 twitter:image: /sims/match-activity-to-skill/match-activity-to-skill.png
 social:
    cards: false

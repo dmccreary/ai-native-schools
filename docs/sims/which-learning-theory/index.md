@@ -1,8 +1,8 @@
 ---
 title: "Which Learning Theory?"
 description: "Classify eight classroom scenarios as constructivism, social constructivism, constructionism, or social constructionism."
-image: /sims/which-learning-theory/which-learning-theory.png
-og:image: /sims/which-learning-theory/which-learning-theory.png
+image: sims/which-learning-theory/which-learning-theory.png
+og:image: sims/which-learning-theory/which-learning-theory.png
 twitter:image: /sims/which-learning-theory/which-learning-theory.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Which Benefit or Risk?"
 description: "Distinguish eight statements from AI-first school stories as one of two benefits or one of six risks."
-image: /sims/which-benefit-or-risk/which-benefit-or-risk.png
-og:image: /sims/which-benefit-or-risk/which-benefit-or-risk.png
+image: sims/which-benefit-or-risk/which-benefit-or-risk.png
+og:image: sims/which-benefit-or-risk/which-benefit-or-risk.png
 twitter:image: /sims/which-benefit-or-risk/which-benefit-or-risk.png
 social:
    cards: false

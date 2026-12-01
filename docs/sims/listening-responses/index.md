@@ -1,8 +1,8 @@
 ---
 title: "Listening Responses"
 description: "Classify eight replies to a nervous teammate as paraphrase, clarifying question, reflecting feeling, advice, or judgment."
-image: /sims/listening-responses/listening-responses.png
-og:image: /sims/listening-responses/listening-responses.png
+image: sims/listening-responses/listening-responses.png
+og:image: sims/listening-responses/listening-responses.png
 twitter:image: /sims/listening-responses/listening-responses.png
 social:
    cards: false

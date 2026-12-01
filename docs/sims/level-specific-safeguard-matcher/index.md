@@ -1,8 +1,8 @@
 ---
 title: "Level-Specific Safeguard Matcher"
 description: "Choose the lowest of five textbook levels at which each of eight safeguards should first be required."
-image: /sims/level-specific-safeguard-matcher/level-specific-safeguard-matcher.png
-og:image: /sims/level-specific-safeguard-matcher/level-specific-safeguard-matcher.png
+image: sims/level-specific-safeguard-matcher/level-specific-safeguard-matcher.png
+og:image: sims/level-specific-safeguard-matcher/level-specific-safeguard-matcher.png
 twitter:image: /sims/level-specific-safeguard-matcher/level-specific-safeguard-matcher.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "School Decision Stakeholder Match"
 description: "Match ten school decisions to the stakeholder who typically holds them: teacher, principal, district administrator, school board, or family."
-image: /sims/school-decision-stakeholder-match/school-decision-stakeholder-match.png
-og:image: /sims/school-decision-stakeholder-match/school-decision-stakeholder-match.png
+image: sims/school-decision-stakeholder-match/school-decision-stakeholder-match.png
+og:image: sims/school-decision-stakeholder-match/school-decision-stakeholder-match.png
 twitter:image: /sims/school-decision-stakeholder-match/school-decision-stakeholder-match.png
 social:
    cards: false

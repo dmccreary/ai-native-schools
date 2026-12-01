@@ -1,8 +1,8 @@
 ---
 title: "Choose the Move to Cross the Chasm"
 description: "Choose, for six situations, the move that best helps an innovation cross the chasm from early adopters to the early majority."
-image: /sims/choose-chasm-crossing-move/choose-chasm-crossing-move.png
-og:image: /sims/choose-chasm-crossing-move/choose-chasm-crossing-move.png
+image: sims/choose-chasm-crossing-move/choose-chasm-crossing-move.png
+og:image: sims/choose-chasm-crossing-move/choose-chasm-crossing-move.png
 twitter:image: /sims/choose-chasm-crossing-move/choose-chasm-crossing-move.png
 social:
    cards: false

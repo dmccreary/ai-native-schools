@@ -1,8 +1,8 @@
 ---
 title: "Equal vs. Equitable Tutoring"
 description: "Compare an equal split of 45 tutoring hours with an equitable one by finding the allocation that brings three students to a score of 80."
-image: /sims/equal-vs-equitable-tutoring/equal-vs-equitable-tutoring.png
-og:image: /sims/equal-vs-equitable-tutoring/equal-vs-equitable-tutoring.png
+image: sims/equal-vs-equitable-tutoring/equal-vs-equitable-tutoring.png
+og:image: sims/equal-vs-equitable-tutoring/equal-vs-equitable-tutoring.png
 twitter:image: /sims/equal-vs-equitable-tutoring/equal-vs-equitable-tutoring.png
 social:
    cards: false

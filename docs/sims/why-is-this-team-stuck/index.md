@@ -1,8 +1,8 @@
 ---
 title: "Why Is This Team Stuck?"
 description: "Attribute the main cause of a student team's difficulty in six short vignettes to one of five causes."
-image: /sims/why-is-this-team-stuck/why-is-this-team-stuck.png
-og:image: /sims/why-is-this-team-stuck/why-is-this-team-stuck.png
+image: sims/why-is-this-team-stuck/why-is-this-team-stuck.png
+og:image: sims/why-is-this-team-stuck/why-is-this-team-stuck.png
 twitter:image: /sims/why-is-this-team-stuck/why-is-this-team-stuck.png
 social:
    cards: false

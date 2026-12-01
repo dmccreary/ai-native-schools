@@ -1,8 +1,8 @@
 ---
 title: "Which Concern Is This?"
 description: "Classify six teacher statements as awareness, informational, or personal concerns, and read the response that answers each one."
-image: /sims/which-self-concern/which-self-concern.png
-og:image: /sims/which-self-concern/which-self-concern.png
+image: sims/which-self-concern/which-self-concern.png
+og:image: sims/which-self-concern/which-self-concern.png
 twitter:image: /sims/which-self-concern/which-self-concern.png
 social:
    cards: false

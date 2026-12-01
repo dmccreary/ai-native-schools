@@ -1,8 +1,8 @@
 ---
 title: "METR Measurement Workflow"
 description: "Read the six steps that turn AI task results into a 50 percent time horizon, then answer five questions about the steps."
-image: /sims/metr-measurement-workflow/metr-measurement-workflow.png
-og:image: /sims/metr-measurement-workflow/metr-measurement-workflow.png
+image: sims/metr-measurement-workflow/metr-measurement-workflow.png
+og:image: sims/metr-measurement-workflow/metr-measurement-workflow.png
 twitter:image: /sims/metr-measurement-workflow/metr-measurement-workflow.png
 social:
    cards: false

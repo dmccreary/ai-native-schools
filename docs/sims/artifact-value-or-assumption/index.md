@@ -1,8 +1,8 @@
 ---
 title: "Artifact, Value, or Assumption?"
 description: "Sort eight statements about a school into Schein's three layers of culture: artifacts, espoused values, and basic assumptions."
-image: /sims/artifact-value-or-assumption/artifact-value-or-assumption.png
-og:image: /sims/artifact-value-or-assumption/artifact-value-or-assumption.png
+image: sims/artifact-value-or-assumption/artifact-value-or-assumption.png
+og:image: sims/artifact-value-or-assumption/artifact-value-or-assumption.png
 twitter:image: /sims/artifact-value-or-assumption/artifact-value-or-assumption.png
 social:
    cards: false

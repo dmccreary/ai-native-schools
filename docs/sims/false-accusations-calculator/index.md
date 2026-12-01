@@ -1,8 +1,8 @@
 ---
 title: "False Accusations Calculator"
 description: "Calculate how many human-written essays an AI detector wrongly flags, the share of flags that are false, and the share of false flags that fall on English-language learners."
-image: /sims/false-accusations-calculator/false-accusations-calculator.png
-og:image: /sims/false-accusations-calculator/false-accusations-calculator.png
+image: sims/false-accusations-calculator/false-accusations-calculator.png
+og:image: sims/false-accusations-calculator/false-accusations-calculator.png
 twitter:image: /sims/false-accusations-calculator/false-accusations-calculator.png
 social:
    cards: false

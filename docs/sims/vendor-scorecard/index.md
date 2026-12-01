@@ -1,8 +1,8 @@
 ---
 title: "Vendor Scorecard"
 description: "Calculate the weighted scores of two vendors and apply the knockout rule to decide which vendor may proceed."
-image: /sims/vendor-scorecard/vendor-scorecard.png
-og:image: /sims/vendor-scorecard/vendor-scorecard.png
+image: sims/vendor-scorecard/vendor-scorecard.png
+og:image: sims/vendor-scorecard/vendor-scorecard.png
 twitter:image: /sims/vendor-scorecard/vendor-scorecard.png
 social:
    cards: false

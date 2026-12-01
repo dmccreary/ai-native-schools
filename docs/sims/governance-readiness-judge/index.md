@@ -1,8 +1,8 @@
 ---
 title: "Governance Readiness Judge"
 description: "Judge six fictional districts as not ready, ready for Level 3, or well placed for Level 4 by applying the must-have and should-have rule."
-image: /sims/governance-readiness-judge/governance-readiness-judge.png
-og:image: /sims/governance-readiness-judge/governance-readiness-judge.png
+image: sims/governance-readiness-judge/governance-readiness-judge.png
+og:image: sims/governance-readiness-judge/governance-readiness-judge.png
 twitter:image: /sims/governance-readiness-judge/governance-readiness-judge.png
 social:
    cards: false

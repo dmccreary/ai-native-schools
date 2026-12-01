@@ -1,8 +1,8 @@
 ---
 title: "Which Lesson Does the Failure Teach?"
 description: "Match seven real failures of technology-first school programs to the lesson each one teaches."
-image: /sims/which-lesson-does-failure-teach/which-lesson-does-failure-teach.png
-og:image: /sims/which-lesson-does-failure-teach/which-lesson-does-failure-teach.png
+image: sims/which-lesson-does-failure-teach/which-lesson-does-failure-teach.png
+og:image: sims/which-lesson-does-failure-teach/which-lesson-does-failure-teach.png
 twitter:image: /sims/which-lesson-does-failure-teach/which-lesson-does-failure-teach.png
 social:
    cards: false

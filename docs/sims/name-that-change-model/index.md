@@ -1,8 +1,8 @@
 ---
 title: "Name That Change Model"
 description: "Match each of eight school change situations to the change model that best addresses it."
-image: /sims/name-that-change-model/name-that-change-model.png
-og:image: /sims/name-that-change-model/name-that-change-model.png
+image: sims/name-that-change-model/name-that-change-model.png
+og:image: sims/name-that-change-model/name-that-change-model.png
 twitter:image: /sims/name-that-change-model/name-that-change-model.png
 social:
    cards: false

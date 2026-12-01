@@ -1,8 +1,8 @@
 ---
 title: "Choose the Microstrategy"
 description: "Choose the microstrategy that best fits each of eight teacher situations, by diagnosing the concern first."
-image: /sims/choose-the-microstrategy/choose-the-microstrategy.png
-og:image: /sims/choose-the-microstrategy/choose-the-microstrategy.png
+image: sims/choose-the-microstrategy/choose-the-microstrategy.png
+og:image: sims/choose-the-microstrategy/choose-the-microstrategy.png
 twitter:image: /sims/choose-the-microstrategy/choose-the-microstrategy.png
 social:
    cards: false

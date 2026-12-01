@@ -1,8 +1,8 @@
 ---
 title: "Mastery Threshold Chooser"
 description: "Examine a table of pass probabilities for five mastery rules and select every rule that meets each of four requirements."
-image: /sims/mastery-threshold-chooser/mastery-threshold-chooser.png
-og:image: /sims/mastery-threshold-chooser/mastery-threshold-chooser.png
+image: sims/mastery-threshold-chooser/mastery-threshold-chooser.png
+og:image: sims/mastery-threshold-chooser/mastery-threshold-chooser.png
 twitter:image: /sims/mastery-threshold-chooser/mastery-threshold-chooser.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "Scale, Extend, or Stop?"
 description: "Apply a pilot decision rule to six pilot results and judge whether each pilot should scale, extend, or stop."
-image: /sims/scale-extend-or-stop/scale-extend-or-stop.png
-og:image: /sims/scale-extend-or-stop/scale-extend-or-stop.png
+image: sims/scale-extend-or-stop/scale-extend-or-stop.png
+og:image: sims/scale-extend-or-stop/scale-extend-or-stop.png
 twitter:image: /sims/scale-extend-or-stop/scale-extend-or-stop.png
 social:
    cards: false

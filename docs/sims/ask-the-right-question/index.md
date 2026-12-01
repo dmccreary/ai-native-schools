@@ -1,8 +1,8 @@
 ---
 title: "Ask the Right Question"
 description: "Match six result claims to the question that best exposes the weakness in each."
-image: /sims/ask-the-right-question/ask-the-right-question.png
-og:image: /sims/ask-the-right-question/ask-the-right-question.png
+image: sims/ask-the-right-question/ask-the-right-question.png
+og:image: sims/ask-the-right-question/ask-the-right-question.png
 twitter:image: /sims/ask-the-right-question/ask-the-right-question.png
 social:
    cards: false

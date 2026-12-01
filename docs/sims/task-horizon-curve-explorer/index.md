@@ -1,8 +1,8 @@
 ---
 title: "Task Horizon Curve Explorer"
 description: "Calculate a model's chance of finishing tasks of different lengths from its 50 percent time horizon, then move the horizon and watch the success curve shift."
-image: /sims/task-horizon-curve-explorer/task-horizon-curve-explorer.png
-og:image: /sims/task-horizon-curve-explorer/task-horizon-curve-explorer.png
+image: sims/task-horizon-curve-explorer/task-horizon-curve-explorer.png
+og:image: sims/task-horizon-curve-explorer/task-horizon-curve-explorer.png
 twitter:image: /sims/task-horizon-curve-explorer/task-horizon-curve-explorer.png
 social:
    cards: false

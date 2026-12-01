@@ -1,8 +1,8 @@
 ---
 title: "Find the Missing Safeguard"
 description: "Read six pilot plans against the seven-risk pilot checklist and find the one risk each plan fails to address."
-image: /sims/find-the-missing-safeguard/find-the-missing-safeguard.png
-og:image: /sims/find-the-missing-safeguard/find-the-missing-safeguard.png
+image: sims/find-the-missing-safeguard/find-the-missing-safeguard.png
+og:image: sims/find-the-missing-safeguard/find-the-missing-safeguard.png
 twitter:image: /sims/find-the-missing-safeguard/find-the-missing-safeguard.png
 social:
    cards: false

@@ -1,8 +1,8 @@
 ---
 title: "AI Terms Classifier"
 description: "Place eight example systems in the narrowest of six nested categories, from Not AI to AI agent."
-image: /sims/ai-terms-classifier/ai-terms-classifier.png
-og:image: /sims/ai-terms-classifier/ai-terms-classifier.png
+image: sims/ai-terms-classifier/ai-terms-classifier.png
+og:image: sims/ai-terms-classifier/ai-terms-classifier.png
 twitter:image: /sims/ai-terms-classifier/ai-terms-classifier.png
 social:
    cards: false

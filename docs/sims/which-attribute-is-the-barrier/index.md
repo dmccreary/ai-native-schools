@@ -1,8 +1,8 @@
 ---
 title: "Which Attribute Is the Barrier?"
 description: "Name the innovation attribute that is the barrier behind each of eight teacher comments about a new tool."
-image: /sims/which-attribute-is-the-barrier/which-attribute-is-the-barrier.png
-og:image: /sims/which-attribute-is-the-barrier/which-attribute-is-the-barrier.png
+image: sims/which-attribute-is-the-barrier/which-attribute-is-the-barrier.png
+og:image: sims/which-attribute-is-the-barrier/which-attribute-is-the-barrier.png
 twitter:image: /sims/which-attribute-is-the-barrier/which-attribute-is-the-barrier.png
 social:
    cards: false

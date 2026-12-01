@@ -1,8 +1,8 @@
 ---
 title: "Four Thinking Skills Sorter"
 description: "Classify eight school activities as decomposition, pattern recognition, abstraction, or algorithmic thinking."
-image: /sims/four-thinking-skills-sorter/four-thinking-skills-sorter.png
-og:image: /sims/four-thinking-skills-sorter/four-thinking-skills-sorter.png
+image: sims/four-thinking-skills-sorter/four-thinking-skills-sorter.png
+og:image: sims/four-thinking-skills-sorter/four-thinking-skills-sorter.png
 twitter:image: /sims/four-thinking-skills-sorter/four-thinking-skills-sorter.png
 social:
    cards: false

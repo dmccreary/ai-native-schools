@@ -1,8 +1,8 @@
 ---
 title: "AI Cost per Student Calculator"
 description: "Calculate the yearly AI inference cost per student from tokens per session, sessions per day, school days, and price per million tokens, then explore how price changes the result."
-image: /sims/ai-cost-per-student-calculator/ai-cost-per-student-calculator.png
-og:image: /sims/ai-cost-per-student-calculator/ai-cost-per-student-calculator.png
+image: sims/ai-cost-per-student-calculator/ai-cost-per-student-calculator.png
+og:image: sims/ai-cost-per-student-calculator/ai-cost-per-student-calculator.png
 twitter:image: /sims/ai-cost-per-student-calculator/ai-cost-per-student-calculator.png
 social:
    cards: false
