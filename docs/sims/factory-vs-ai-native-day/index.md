@@ -51,7 +51,7 @@ The poster also shows the risks. One student in the AI-native morning works alon
 
 Every number in the zones comes from the book's chapters, and each fact names its chapter. The length of the compressed morning, "about two to three hours", is the book's own phrase from Chapter 11.
 
-The background is a text-free SVG made by `make-factory-day-svg.py` in this folder. That script also prints the zone percentages used in `data.json`. The SVG is the working image. `image-prompt.md` describes the same scene for an optional painted version, with every object placed so the same zones still fit.
+The background is a text-free painted image made from `image-prompt.md` in this folder. The prompt leaves an empty band of sky at the top, where the overlay places the two column headers, **Factory School Model** and **AI-Native School Model**. An earlier hand-built SVG version, made by `make-factory-day-svg.py`, is kept in the folder for reference.
 
 ## Lesson Plan
 
