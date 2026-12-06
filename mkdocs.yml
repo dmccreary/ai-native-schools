@@ -152,8 +152,6 @@ nav:
       - AI Terms Classifier: sims/ai-terms-classifier/index.md
       - AI Tutor Design Judge: sims/ai-tutor-design-judge/index.md
       - "Alpha or Unbound?": sims/alpha-or-unbound/index.md
-      - Anatomy of a Learning Record: sims/anatomy-of-a-learning-record/index.md
-      - "Answer Machine vs. Thinking Tutor": sims/answer-machine-vs-thinking-tutor/index.md
       - "Artifact, Value, or Assumption?": sims/artifact-value-or-assumption/index.md
       - Ask the Right Question: sims/ask-the-right-question/index.md
       - Bloom Level Task Sorter: sims/bloom-level-task-sorter/index.md
@@ -164,16 +162,12 @@ nav:
       - Coach Capacity Calculator: sims/coach-capacity-calculator/index.md
       - Contract Clause Review: sims/contract-clause-review/index.md
       - Cost Per Student by Level: sims/cost-per-student-by-level/index.md
-      - Crossing the Chasm: sims/crossing-the-chasm-overlay/index.md
       - Doubling Time Projection Calculator: sims/doubling-time-projection-calculator/index.md
-      - "The EdTech Hype Cycle": sims/edtech-hype-cycle-overlay/index.md
       - "Empathy or Not?": sims/empathy-or-not/index.md
       - Equal Versus Equitable Tutoring: sims/equal-vs-equitable-tutoring/index.md
       - Evidence Tier Claim Checker: sims/evidence-tier-claim-checker/index.md
-      - "The Factory Day vs. the AI-Native Day": sims/factory-vs-ai-native-day/index.md
       - False Accusations Calculator: sims/false-accusations-calculator/index.md
       - Find the Missing Safeguard: sims/find-the-missing-safeguard/index.md
-      - "Five Levels: Textbooks and Self-Driving Cars": sims/five-levels-textbooks-and-cars/index.md
       - Force Field Balance: sims/force-field-balance/index.md
       - Four Thinking Skills Sorter: sims/four-thinking-skills-sorter/index.md
       - Four-Fifths Bias Audit Calculator: sims/four-fifths-bias-audit-calculator/index.md
@@ -184,7 +178,6 @@ nav:
       - "Is This a Normal Dip?": sims/is-this-a-normal-dip/index.md
       - "Is This Data Identifying?": sims/is-this-data-identifying/index.md
       - Judging the Evidence for a Shorter Morning: sims/judging-evidence-for-shorter-morning/index.md
-      - Kotter's Eight Steps as a Mountain Trail: sims/kotter-mountain-trail/index.md
       - Level-Specific Safeguard Matcher: sims/level-specific-safeguard-matcher/index.md
       - Listening Responses: sims/listening-responses/index.md
       - Mastery Threshold Chooser: sims/mastery-threshold-chooser/index.md
@@ -195,25 +188,19 @@ nav:
       - "One Lesson, Many Readiness Levels": sims/one-lesson-many-readiness-levels/index.md
       - Prerequisite Chain Diagnosis: sims/prerequisite-chain-diagnosis/index.md
       - Product Level Classifier: sims/product-level-classifier/index.md
-      - "Promise and Peril: Five AI-First Cases": sims/promise-and-peril-cases/index.md
       - Ready Concepts Finder: sims/ready-concepts-finder/index.md
       - "Reinforcing or Balancing?": sims/reinforcing-or-balancing/index.md
       - "Rider, Elephant, or Path?": sims/rider-elephant-path/index.md
-      - The Rider, the Elephant and the Path: sims/rider-elephant-path-overlay/index.md
       - "Scale, Extend, or Stop?": sims/scale-extend-or-stop/index.md
-      - Schein's Culture Iceberg: sims/schein-culture-iceberg/index.md
       - School Decision Stakeholder Match: sims/school-decision-stakeholder-match/index.md
       - Schooling and EdTech Timeline: sims/schooling-edtech-timeline/index.md
       - Seat Time Versus Mastery: sims/seat-time-vs-mastery/index.md
-      - "Seat Time vs. Mastery": sims/seat-time-vs-mastery-poster/index.md
       - Source Credibility Checker: sims/source-credibility-checker/index.md
       - Spacing and Retrieval Retention Explorer: sims/spacing-retrieval-retention-explorer/index.md
-      - "The Student Record Vault": sims/student-record-vault/index.md
       - Task Horizon Curve Explorer: sims/task-horizon-curve-explorer/index.md
       - Tutor Reply Hint Levels: sims/tutor-reply-hint-levels/index.md
       - Vendor Scorecard: sims/vendor-scorecard/index.md
       - Verify the AI Summary: sims/verify-the-ai-summary/index.md
-      - "What a Textbook Costs per Student": sims/textbook-cost-per-student-poster/index.md
       - "What Level of Use Is This?": sims/what-level-of-use/index.md
       - "Where Is It on the Hype Cycle?": sims/where-on-hype-cycle/index.md
       - Where the Minutes Go in a Traditional School Day: sims/school-day-minute-map/index.md
@@ -226,6 +213,21 @@ nav:
       - "Who May See This Record?": sims/who-may-see-this-record/index.md
       - "Why Is This Team Stuck?": sims/why-is-this-team-stuck/index.md
 
+  - Posters:
+      - Poster Ideas: posters/poster-ideas.md
+      - "Seat Time vs. Mastery": sims/seat-time-vs-mastery-poster/index.md
+      - "Five Levels: Textbooks and Self-Driving Cars": sims/five-levels-textbooks-and-cars/index.md
+      - "What a Textbook Costs per Student": sims/textbook-cost-per-student-poster/index.md
+      - Anatomy of a Learning Record: sims/anatomy-of-a-learning-record/index.md
+      - "The Student Record Vault": sims/student-record-vault/index.md
+      - "Answer Machine vs. Thinking Tutor": sims/answer-machine-vs-thinking-tutor/index.md
+      - Crossing the Chasm: sims/crossing-the-chasm-overlay/index.md
+      - "The EdTech Hype Cycle": sims/edtech-hype-cycle-overlay/index.md
+      - Kotter's Eight Steps as a Mountain Trail: sims/kotter-mountain-trail/index.md
+      - Schein's Culture Iceberg: sims/schein-culture-iceberg/index.md
+      - The Rider, the Elephant and the Path: sims/rider-elephant-path-overlay/index.md
+      - "The Factory Day vs. the AI-Native Day": sims/factory-vs-ai-native-day/index.md
+      - "Promise and Peril: Five AI-First Cases": sims/promise-and-peril-cases/index.md
   - Appendices:
       - AI-First Stories: appendices/ai-first-stories.md
 
