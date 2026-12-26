@@ -230,6 +230,7 @@ nav:
       - "Promise and Peril: Five AI-First Cases": sims/promise-and-peril-cases/index.md
   - Appendices:
       - AI-First Stories: appendices/ai-first-stories.md
+      - "Book Review: The Educated Mind": appendices/the-educated-mind.md
 
   - FAQ: faq.md
   - Glossary: glossary.md
